@@ -1,1 +1,1 @@
-Hi, I'm Aldy 👋 I'm a Software Engineer in Jakarta, currently at PINTU. I also build my own apps and the websites around them. Get in touch on [LinkedIn](https://www.linkedin.com/in/iputualdy/) or [X](https://x.com/ialdyksma).
+Hi, I'm Aldy 👋 I'm a Software Engineer in Jakarta, currently at <a href="https://pintu.co.id"><img src="pintu.png" alt="" width="16" height="16"></a> [PINTU](https://pintu.co.id). I also build my own apps and the websites around them. Get in touch on [LinkedIn](https://www.linkedin.com/in/iputualdy/) or [X](https://x.com/ialdyksma).
